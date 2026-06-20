@@ -31,4 +31,5 @@ public class EmpleadoController {
   public Empleado registrarEmpleado(@RequestBody Empleado empleado) {
     return empleadoRepository.save(empleado);
   }
+  
 }
