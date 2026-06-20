@@ -1,0 +1,16 @@
+# React
+frontend-tempus/node_modules/
+frontend-tempus/build/
+
+# Spring Boot
+backend-tempus/target/
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
